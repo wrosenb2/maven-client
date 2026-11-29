@@ -1,0 +1,20 @@
+[project]
+name = "maven-client"
+version = "0.1.0"
+description = "Search Maven Central, download artifacts, and identify JARs"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = ["click>=8.2", "requests>=2.32", "rich>=14"]
+
+[project.scripts]
+maven-client = "main:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main"]
