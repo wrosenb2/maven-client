@@ -6,7 +6,7 @@ import pytest
 import requests
 from click.testing import CliRunner
 
-from main import main
+from maven_client.cli import main
 
 
 @pytest.fixture

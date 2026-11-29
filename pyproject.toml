@@ -7,7 +7,7 @@ requires-python = ">=3.14"
 dependencies = ["click>=8.2", "requests>=2.32", "rich>=14"]
 
 [project.scripts]
-maven-client = "main:main"
+maven-client = "maven_client.cli:main"
 
 [dependency-groups]
 dev = ["pytest>=8"]
@@ -17,4 +17,5 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
+packages = ["maven_client"]
 py-modules = ["main"]
